@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T17:50:12.552609+00:00",
+  "generated_at": "2026-12-02T00:44:23.680287+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -147,6 +147,15 @@
       "tags": []
     },
     {
+      "title": "Mathematics, cryptography and AI",
+      "url": "https://privacyinternational.org/news-analysis/5907/mathematics-cryptography-and-ai",
+      "date": "01 Dec 2026",
+      "source": "Privacy International",
+      "section": "regulation",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "Is Your Doctor an App Now?",
       "url": "https://privacyinternational.org/long-read/5902/your-doctor-app-now",
       "date": "26 Nov 2026",
@@ -204,15 +213,6 @@
       "title": "Artificial Intelligence Agencies",
       "url": "https://privacyinternational.org/long-read/5879/artificial-intelligence-agencies",
       "date": "03 Nov 2026",
-      "source": "Privacy International",
-      "section": "regulation",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Mapping Facial Recognition use in Schools",
-      "url": "https://privacyinternational.org/key-resources/5878/mapping-facial-recognition-use-schools",
-      "date": "28 Oct 2026",
       "source": "Privacy International",
       "section": "regulation",
       "summary": "",
@@ -417,6 +417,33 @@
       "tags": []
     },
     {
+      "title": "LLM Training Outsourcing in the Philippines: 2027 Data Ops",
+      "url": "https://www.smartdatacollective.com/llm-training-outsourcing-philippines-labels-reasoning/",
+      "date": "01 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Use step-level evidence to assess the team that will review your training data.",
+      "tags": []
+    },
+    {
+      "title": "Asia-Pacific CDN Coverage Data: 7 Providers by Country",
+      "url": "https://www.smartdatacollective.com/cdn-providers-asia-pacific-traffic/",
+      "date": "01 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Verify advertised locations and measure real customer paths before accepting coverage in a target market.",
+      "tags": []
+    },
+    {
+      "title": "Choosing the Next Training Batch from Your Model’s Mistakes",
+      "url": "https://www.smartdatacollective.com/choose-next-training-batch-model-mistakes/",
+      "date": "30 Nov 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A refund-routing example shows which mistakes to train on and how to check the next model.",
+      "tags": []
+    },
+    {
       "title": "5 Residential Rotating Proxy Services for Web Scraping",
       "url": "https://www.smartdatacollective.com/rotating-proxy-services-large-scale-scraping/",
       "date": "27 Nov 2026",
@@ -462,30 +489,39 @@
       "tags": []
     },
     {
-      "title": "Where Intelligent Automation & Data Pipelines Pay Off First",
-      "url": "https://www.smartdatacollective.com/intelligent-automation-data-pipelines-pay-off-first/",
-      "date": "25 Nov 2026",
-      "source": "SmartData Collective",
+      "title": "Frameworks That Will Define Agentic AI Development in 2027",
+      "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
+      "date": "01 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Start with high-volume data checks where baseline metrics prove payoff, not enterprise-wide promises.",
+      "summary": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
       "tags": []
     },
     {
-      "title": "What Should a Managed IT Service Agreement Include?",
-      "url": "https://www.smartdatacollective.com/should-managed-it-service-agreement-include/",
-      "date": "25 Nov 2026",
-      "source": "SmartData Collective",
+      "title": "The Only Free Course You Need To Become a Professional Data Engineer",
+      "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
+      "date": "01 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "A fast help desk reply means little without clear resolution SLAs, log ownership, and exit terms.",
+      "summary": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
       "tags": []
     },
     {
-      "title": "OpenRouter Drops Three AI Providers After Prompt Leaks",
-      "url": "https://www.smartdatacollective.com/openrouter-drops-three-ai-providers-prompt-leaks/",
-      "date": "25 Nov 2026",
-      "source": "SmartData Collective",
+      "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
+      "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
+      "date": "01 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "The model name on a support ticket won't tell you who saw the customer's prompt.",
+      "summary": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons, homework, projects, and community-based learning.",
+      "tags": []
+    },
+    {
+      "title": "7 Best Rust Packages for Building AI Agents in 2026",
+      "url": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
+      "date": "01 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Explore 7 popular Rust libraries for building AI agents, with LLM integrations, MCP tools, multi-agent systems, RAG, memory, and efficient production workflows.",
       "tags": []
     },
     {
@@ -504,42 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
-      "tags": []
-    },
-    {
-      "title": "Blending Unsupervised Clustering Tasks with Scikit-LLM",
-      "url": "https://www.kdnuggets.com/blending-unsupervised-clustering-tasks-with-scikit-llm",
-      "date": "27 Nov 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "A two-stage pipeline for document clustering and LLM-driven topic discovery, aided by Scikit-LLM's summarization tools.",
-      "tags": []
-    },
-    {
-      "title": "10 GitHub Repositories to Master AI Decision Models",
-      "url": "https://www.kdnuggets.com/10-github-repositories-to-master-ai-decision-models",
-      "date": "27 Nov 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Explore 10 GitHub repositories to learn how to build, train, fine-tune, deploy, and evaluate AI decision models that make faster, more efficient decisions.",
-      "tags": []
-    },
-    {
-      "title": "How to Future-Proof Your Data Career as Coding Agents Take Over Routine Work",
-      "url": "https://www.kdnuggets.com/how-to-future-proof-your-data-career-as-coding-agents-take-over-routine-work",
-      "date": "26 Nov 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "The skills that keep you irreplaceable when AI handles the boilerplate.",
-      "tags": []
-    },
-    {
-      "title": "Top 5 Open-Source Alternatives to OpenAI Dots",
-      "url": "https://www.kdnuggets.com/top-5-open-source-alternatives-to-openai-dots",
-      "date": "26 Nov 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Explore top open-source alternatives to OpenAI Dots for building always-on AI agents with persistent memory, task automation, custom skills, and local deployment.",
       "tags": []
     }
   ]
