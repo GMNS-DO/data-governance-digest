@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T00:44:23.680287+00:00",
+  "generated_at": "2026-12-03T05:55:07.841556+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -147,6 +147,15 @@
       "tags": []
     },
     {
+      "title": "Legal Briefing: Challenging Tech-Enabled Human Rights Abuses in Migration Enforcement and Border Control",
+      "url": "https://privacyinternational.org/report/5908/legal-briefing-challenging-tech-enabled-human-rights-abuses-migration-enforcement-and",
+      "date": "02 Dec 2026",
+      "source": "Privacy International",
+      "section": "regulation",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "Mathematics, cryptography and AI",
       "url": "https://privacyinternational.org/news-analysis/5907/mathematics-cryptography-and-ai",
       "date": "01 Dec 2026",
@@ -203,15 +212,6 @@
     {
       "title": "Artifical Intelligence Agencies: The Use and Regulation of AI in UK Intelligence Agencies",
       "url": "https://privacyinternational.org/report/5880/artifical-intelligence-agencies-use-and-regulation-ai-uk-intelligence-agencies",
-      "date": "03 Nov 2026",
-      "source": "Privacy International",
-      "section": "regulation",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Artificial Intelligence Agencies",
-      "url": "https://privacyinternational.org/long-read/5879/artificial-intelligence-agencies",
       "date": "03 Nov 2026",
       "source": "Privacy International",
       "section": "regulation",
@@ -489,6 +489,24 @@
       "tags": []
     },
     {
+      "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
+      "url": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
+      "date": "02 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "A practical, distribution-free way to make any model report its own uncertainty.",
+      "tags": []
+    },
+    {
+      "title": "10 GitHub Repositories to Master SQL for Data Science",
+      "url": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
+      "date": "02 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt.",
+      "tags": []
+    },
+    {
       "title": "Frameworks That Will Define Agentic AI Development in 2027",
       "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
       "date": "01 Dec 2026",
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Explore 7 popular Rust libraries for building AI agents, with LLM integrations, MCP tools, multi-agent systems, RAG, memory, and efficient production workflows.",
-      "tags": []
-    },
-    {
-      "title": "The Roadmap to Becoming a Data Scientist in 2026 (The Role Has Changed)",
-      "url": "https://www.kdnuggets.com/the-roadmap-to-becoming-a-data-scientist-in-2026-the-role-has-changed",
-      "date": "30 Nov 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Data scientist is still one of tech’s most sought-after roles, but the job description of 2026 looks very different from what it did even two years ago. Here’s how to build toward it.",
-      "tags": []
-    },
-    {
-      "title": "5 Useful Python Scripts for Building Your First AI Agent",
-      "url": "https://www.kdnuggets.com/5-useful-python-scripts-for-building-your-first-ai-agent",
-      "date": "30 Nov 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn to build your first AI agent with 5 practical Python scripts covering tool use, planning, memory, error recovery, and safety.",
       "tags": []
     }
   ]
