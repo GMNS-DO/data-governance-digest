@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T05:55:07.841556+00:00",
-  "article_count": 60,
+  "generated_at": "2026-12-04T06:35:46.137323+00:00",
+  "article_count": 54,
   "articles": [
     {
       "title": "Generative AI acceptable use policy: what to include (free template)",
@@ -156,9 +156,27 @@
       "tags": []
     },
     {
+      "title": "Consent in Schools: Who? What? When? How?",
+      "url": "https://privacyinternational.org/long-read/5909/consent-schools-who-what-when-how",
+      "date": "02 Dec 2026",
+      "source": "Privacy International",
+      "section": "regulation",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "Mathematics, cryptography and AI",
       "url": "https://privacyinternational.org/news-analysis/5907/mathematics-cryptography-and-ai",
       "date": "01 Dec 2026",
+      "source": "Privacy International",
+      "section": "regulation",
+      "summary": "",
+      "tags": []
+    },
+    {
+      "title": "Download our Teacher's Guide to Facial Recognition in Schools: UK Edition",
+      "url": "https://privacyinternational.org/report/5904/download-our-teachers-guide-facial-recognition-schools-uk-edition",
+      "date": "30 Nov 2026",
       "source": "Privacy International",
       "section": "regulation",
       "summary": "",
@@ -192,102 +210,12 @@
       "tags": []
     },
     {
-      "title": "Mapping Facial Recognition in Schools",
-      "url": "https://privacyinternational.org/explainer/5885/mapping-facial-recognition-schools",
+      "title": "Teacher's Guide to Facial Recognition in Schools: UK Edition",
+      "url": "https://privacyinternational.org/news-analysis/5886/teachers-guide-facial-recognition-schools-uk-edition",
       "date": "09 Nov 2026",
       "source": "Privacy International",
       "section": "regulation",
       "summary": "",
-      "tags": []
-    },
-    {
-      "title": "What are the dangers of Intelligence Agencies using AI tools for surveillance?",
-      "url": "https://privacyinternational.org/news-analysis/5881/what-are-dangers-intelligence-agencies-using-ai-tools-surveillance",
-      "date": "03 Nov 2026",
-      "source": "Privacy International",
-      "section": "regulation",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Artifical Intelligence Agencies: The Use and Regulation of AI in UK Intelligence Agencies",
-      "url": "https://privacyinternational.org/report/5880/artifical-intelligence-agencies-use-and-regulation-ai-uk-intelligence-agencies",
-      "date": "03 Nov 2026",
-      "source": "Privacy International",
-      "section": "regulation",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Navigating AI and Privacy in Employment",
-      "url": "https://www.merudata.com/single-post/navigating-ai-and-privacy-in-employment",
-      "date": "17 Aug 2026",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "As businesses rapidly integrate AI into everyday operations, legal risk assessments are often struggling to keep pace. This creates growing challenges at the intersection of employment law, privacy, data protection, and emerging AI regulations. In this webinar, Priya Keshav, Founder CEO of Meru Data, along with Deepa Menon and Hannah Wilkins, Partners at Eversheds Sutherland, shared practical insights on navigating the evolving legal, privacy, and employment-related challenges associated...",
-      "tags": []
-    },
-    {
-      "title": "Children's Data and App Store Accountability Laws",
-      "url": "https://www.merudata.com/single-post/children-s-data-and-app-store-accountability-laws",
-      "date": "17 Aug 2026",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "Children’s privacy is rapidly evolving beyond traditional COPPA compliance. New state laws, expanding FTC enforcement, age assurance requirements, and app store accountability measures are reshaping how businesses manage data related to minors and teens. In this episode of Simplifying for Success, Priya Keshav, Founder and CEO of Meru Data, is joined by Nerissa Coyle McGinn, Partner at Loeb Loeb LLP, to discuss the changing regulatory landscape and what businesses need to do to prepare....",
-      "tags": []
-    },
-    {
-      "title": "From Planning to Proof: Navigating the New CCPA Risk Assessment Requirements",
-      "url": "https://www.merudata.com/single-post/from-planning-to-proof-navigating-the-new-ccpa-risk-assessment-requirements",
-      "date": "17 Aug 2026",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "Recent updates to the CCPA Regulations establish clear standards for conducting privacy risk assessments, introducing new obligations around timing, documentation, executive oversight, and ongoing review. For many organizations, these requirements represent a significant shift from informal privacy reviews to structured, auditable compliance processes. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and Jennifer Sheridan, Founder of JLSheridan Law, will break down: When risk...",
-      "tags": []
-    },
-    {
-      "title": "Cyber Security Audits Under CCPA: Key Requirements and Best Practices",
-      "url": "https://www.merudata.com/single-post/cyber-security-audits-under-ccpa-key-requirements-and-best-practices",
-      "date": "17 Aug 2026",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "California’s updated CCPA regulations raised the bar for privacy and security governance, introducing phased cybersecurity audit obligations for qualifying businesses beginning in 2026. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and Austin Manes, Privacy Counsel at Herbert Smith Freehills Kramer LLP, provide a practical understanding of what these requirements mean, how to determine whether your organization may be affected, and how to prepare for compliance. Topics...",
-      "tags": []
-    },
-    {
-      "title": "Navigating the California Delete Act and DROP System: How to Prepare",
-      "url": "https://www.merudata.com/single-post/navigating-the-california-delete-act-and-drop-system-how-to-prepare",
-      "date": "17 Aug 2026",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "The California Delete Act and the Data Rights Online Portal (DROP) system introduce new compliance requirements for businesses managing consumer data and privacy requests. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and Jordan L. Fischer, Founder Managing Partner of Fischer Law LLC, discuss the implications of this legislation and what organizations need to know to prepare for the evolving regulatory landscape. As privacy regulations continue to expand, organizations must...",
-      "tags": []
-    },
-    {
-      "title": "Federal Trade Commission Enforcement and Settlement: Real-World Impacts on Company Data Retention Programs",
-      "url": "https://www.merudata.com/single-post/federal-trade-commission-enforcement-and-settlement-real-world-impacts-on-company-data-retention-pr",
-      "date": "17 Aug 2026",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "The Federal Trade Commission’s recent settlements and enforcement actions are redefining how organizations handle data consent and retention. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and James A. Sherer, Partner at Baker Hostetler LLP, examine the real‑world implications of these developments for corporate data retention programs. The conversation highlights what companies need to do to align their retention practices with evolving regulatory expectations while still...",
-      "tags": []
-    },
-    {
-      "title": "Webinar -How to Evaluated AI Use Cases",
-      "url": "https://www.merudata.com/single-post/webinar-how-to-evaluated-ai-use-cases",
-      "date": "14 Aug 2026",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "In this episode, Priya Keshav and Reena Bajowala discuss simplifying for success in AI. Priya Keshav is the founder and owner of Meru Data, where she helps organizations worldwide simplify and sustain privacy and AI governance programs. Reena Bajowala brings deep experience in AI, cybersecurity, and privacy, advising clients on evaluating AI risks, implementing mitigations, and building compliant governance frameworks. In this episode, they discuss how in-house counsel should evaluate new AI...",
-      "tags": []
-    },
-    {
-      "title": "Webinar Audio - Navigating the Evolving Privacy Enforcement Landscape and AdTech: Practical Tips for Compliance",
-      "url": "https://www.merudata.com/single-post/webinar-audio-navigating-the-evolving-privacy-enforcement-landscape-and-adtech-practical-tips-for",
-      "date": "21 Nov 2025",
-      "source": "Merudata Blog",
-      "section": "news",
-      "summary": "Listen to Meru Data's podcast on the rapidly evolving privacy enforcement landscape and AdTech compliance. Learn about the CPPA’s action against Tractor Supply, the new multi-state privacy consortium, and practical steps to strengthen your privacy program. Featuring insights from Priya Keshav and Sundeep Kapur, this IAPP-approved session offers clear guidance for navigating rising regulatory risks.",
       "tags": []
     },
     {
@@ -417,12 +345,30 @@
       "tags": []
     },
     {
+      "title": "Turning Plant Operational Data into Decisions with Software",
+      "url": "https://www.smartdatacollective.com/turning-operational-data-decisions-custom/",
+      "date": "03 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A buyer knows a shipment is late. The planner is working from yesterday’s stock records, and the crew is setting up for a job that needs the missing lot. Each team has…",
+      "tags": []
+    },
+    {
+      "title": "How to Use Continuous Sensor Data for Cold Chain Decisions",
+      "url": "https://www.smartdatacollective.com/use-continuous-sensor-data-cold-chain-decisions/",
+      "date": "03 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A door opening and an overnight cooler failure can both raise the air temperature. The person on call needs to know which signal changed, how long it stayed high, and whether any…",
+      "tags": []
+    },
+    {
       "title": "LLM Training Outsourcing in the Philippines: 2027 Data Ops",
       "url": "https://www.smartdatacollective.com/llm-training-outsourcing-philippines-labels-reasoning/",
       "date": "01 Dec 2026",
       "source": "SmartData Collective",
       "section": "news",
-      "summary": "Use step-level evidence to assess the team that will review your training data.",
+      "summary": "For teams budgeting large language model (LLM) training and evaluation work in the Philippines for 2027, a correct final answer tells only part of the story. A model can give that answer…",
       "tags": []
     },
     {
@@ -431,7 +377,7 @@
       "date": "01 Dec 2026",
       "source": "SmartData Collective",
       "section": "news",
-      "summary": "Verify advertised locations and measure real customer paths before accepting coverage in a target market.",
+      "summary": "In an Asia-Pacific coverage map, a CDN can put a dot on Jakarta and still serve a particular customer’s traffic from Singapore. Start a coverage comparison by asking what each dot represents:…",
       "tags": []
     },
     {
@@ -440,7 +386,7 @@
       "date": "30 Nov 2026",
       "source": "SmartData Collective",
       "section": "news",
-      "summary": "A refund-routing example shows which mistakes to train on and how to check the next model.",
+      "summary": "Build the next training batch around a recurring mistake the model has enough information to resolve. Group related examples by incident, check the labels and add examples on both sides of the…",
       "tags": []
     },
     {
@@ -449,7 +395,7 @@
       "date": "27 Nov 2026",
       "source": "SmartData Collective",
       "section": "news",
-      "summary": "A low price per gigabyte can hide a much larger first bill.",
+      "summary": "Thordata, IPRoyal, Webshare, DataImpulse, and Proxy-Seller sell residential proxy traffic with different purchase minimums and billing terms. If you’re comparing options for an approved data collection project, turn the headline rate into…",
       "tags": []
     },
     {
@@ -458,7 +404,7 @@
       "date": "26 Nov 2026",
       "source": "SmartData Collective",
       "section": "news",
-      "summary": "Two platforms can claim credit for the same buyer without proving which ad actually moved revenue.",
+      "summary": "A connected TV platform and a mobile platform can both claim credit for the same sale. Meanwhile, the order system records one purchase. That is one way data fragmentation can distort a…",
       "tags": []
     },
     {
@@ -467,25 +413,25 @@
       "date": "26 Nov 2026",
       "source": "SmartData Collective",
       "section": "news",
-      "summary": "Annotators can agree on every routine ticket and still miss the rare escalations that break production.",
+      "summary": "Two annotators can agree on nearly every support ticket and still miss the ones that need escalation. A dashboard that averages those tickets together can look healthy. Before releasing the dataset, check…",
       "tags": []
     },
     {
-      "title": "Why Your Redo Jobs Hold the Best Data in Your Franchise",
-      "url": "https://www.smartdatacollective.com/why-your-redo-jobs-hold-best-data-franchise/",
-      "date": "25 Nov 2026",
-      "source": "SmartData Collective",
+      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
+      "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
+      "date": "03 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Before blaming a field crew for a second truck roll, sort your callback log by plan, people, and parts.",
+      "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
       "tags": []
     },
     {
-      "title": "The Line Item Behind Public Web Data in BI: Proxy Bandwidth",
-      "url": "https://www.smartdatacollective.com/line-item-behind-public-web-data-bi/",
-      "date": "25 Nov 2026",
-      "source": "SmartData Collective",
+      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
+      "url": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
+      "date": "03 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Public web proxy traffic belongs in your BI budget right beside warehouse compute and storage.",
+      "summary": "Your favorite coding agent can do so much more with these 10 tools.",
       "tags": []
     },
     {
