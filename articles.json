@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T06:35:46.137323+00:00",
-  "article_count": 54,
+  "generated_at": "2026-12-05T14:55:28.047137+00:00",
+  "article_count": 60,
   "articles": [
     {
       "title": "Generative AI acceptable use policy: what to include (free template)",
@@ -219,6 +219,78 @@
       "tags": []
     },
     {
+      "title": "Navigating AI and Privacy in Employment",
+      "url": "https://www.merudata.com/single-post/navigating-ai-and-privacy-in-employment",
+      "date": "17 Aug 2026",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "As businesses rapidly integrate AI into everyday operations, legal risk assessments are often struggling to keep pace. This creates growing challenges at the intersection of employment law, privacy, data protection, and emerging AI regulations. In this webinar, Priya Keshav, Founder CEO of Meru Data, along with Deepa Menon and Hannah Wilkins, Partners at Eversheds Sutherland, shared practical insights on navigating the evolving legal, privacy, and employment-related challenges associated...",
+      "tags": []
+    },
+    {
+      "title": "Children's Data and App Store Accountability Laws",
+      "url": "https://www.merudata.com/single-post/children-s-data-and-app-store-accountability-laws",
+      "date": "17 Aug 2026",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "Children’s privacy is rapidly evolving beyond traditional COPPA compliance. New state laws, expanding FTC enforcement, age assurance requirements, and app store accountability measures are reshaping how businesses manage data related to minors and teens. In this episode of Simplifying for Success, Priya Keshav, Founder and CEO of Meru Data, is joined by Nerissa Coyle McGinn, Partner at Loeb Loeb LLP, to discuss the changing regulatory landscape and what businesses need to do to prepare....",
+      "tags": []
+    },
+    {
+      "title": "From Planning to Proof: Navigating the New CCPA Risk Assessment Requirements",
+      "url": "https://www.merudata.com/single-post/from-planning-to-proof-navigating-the-new-ccpa-risk-assessment-requirements",
+      "date": "17 Aug 2026",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "Recent updates to the CCPA Regulations establish clear standards for conducting privacy risk assessments, introducing new obligations around timing, documentation, executive oversight, and ongoing review. For many organizations, these requirements represent a significant shift from informal privacy reviews to structured, auditable compliance processes. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and Jennifer Sheridan, Founder of JLSheridan Law, will break down: When risk...",
+      "tags": []
+    },
+    {
+      "title": "Cyber Security Audits Under CCPA: Key Requirements and Best Practices",
+      "url": "https://www.merudata.com/single-post/cyber-security-audits-under-ccpa-key-requirements-and-best-practices",
+      "date": "17 Aug 2026",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "California’s updated CCPA regulations raised the bar for privacy and security governance, introducing phased cybersecurity audit obligations for qualifying businesses beginning in 2026. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and Austin Manes, Privacy Counsel at Herbert Smith Freehills Kramer LLP, provide a practical understanding of what these requirements mean, how to determine whether your organization may be affected, and how to prepare for compliance. Topics...",
+      "tags": []
+    },
+    {
+      "title": "Navigating the California Delete Act and DROP System: How to Prepare",
+      "url": "https://www.merudata.com/single-post/navigating-the-california-delete-act-and-drop-system-how-to-prepare",
+      "date": "17 Aug 2026",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "The California Delete Act and the Data Rights Online Portal (DROP) system introduce new compliance requirements for businesses managing consumer data and privacy requests. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and Jordan L. Fischer, Founder Managing Partner of Fischer Law LLC, discuss the implications of this legislation and what organizations need to know to prepare for the evolving regulatory landscape. As privacy regulations continue to expand, organizations must...",
+      "tags": []
+    },
+    {
+      "title": "Federal Trade Commission Enforcement and Settlement: Real-World Impacts on Company Data Retention Programs",
+      "url": "https://www.merudata.com/single-post/federal-trade-commission-enforcement-and-settlement-real-world-impacts-on-company-data-retention-pr",
+      "date": "17 Aug 2026",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "The Federal Trade Commission’s recent settlements and enforcement actions are redefining how organizations handle data consent and retention. In this episode, Priya Keshav, Founder CEO of Meru Data LLC, and James A. Sherer, Partner at Baker Hostetler LLP, examine the real‑world implications of these developments for corporate data retention programs. The conversation highlights what companies need to do to align their retention practices with evolving regulatory expectations while still...",
+      "tags": []
+    },
+    {
+      "title": "Webinar -How to Evaluated AI Use Cases",
+      "url": "https://www.merudata.com/single-post/webinar-how-to-evaluated-ai-use-cases",
+      "date": "14 Aug 2026",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "In this episode, Priya Keshav and Reena Bajowala discuss simplifying for success in AI. Priya Keshav is the founder and owner of Meru Data, where she helps organizations worldwide simplify and sustain privacy and AI governance programs. Reena Bajowala brings deep experience in AI, cybersecurity, and privacy, advising clients on evaluating AI risks, implementing mitigations, and building compliant governance frameworks. In this episode, they discuss how in-house counsel should evaluate new AI...",
+      "tags": []
+    },
+    {
+      "title": "Webinar Audio - Navigating the Evolving Privacy Enforcement Landscape and AdTech: Practical Tips for Compliance",
+      "url": "https://www.merudata.com/single-post/webinar-audio-navigating-the-evolving-privacy-enforcement-landscape-and-adtech-practical-tips-for",
+      "date": "21 Nov 2025",
+      "source": "Merudata Blog",
+      "section": "news",
+      "summary": "Listen to Meru Data's podcast on the rapidly evolving privacy enforcement landscape and AdTech compliance. Learn about the CPPA’s action against Tractor Supply, the new multi-state privacy consortium, and practical steps to strengthen your privacy program. Featuring insights from Priya Keshav and Sundeep Kapur, this IAPP-approved session offers clear guidance for navigating rising regulatory risks.",
+      "tags": []
+    },
+    {
       "title": "Kindergarten lessons and 100,000 emails",
       "url": "https://www.informationbytes.com/2025/08/kindergarten-lessons-and-100000-emails/",
       "date": "20 Aug 2025",
@@ -345,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "Six AI Google Review Tools Compared on Sentiment and Replies",
+      "url": "https://www.smartdatacollective.com/google-review-management-tools-use-ai-sentiment/",
+      "date": "05 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Match SMS invites, AI reply drafts, and multilingual sentiment analytics to your review backlog.",
+      "tags": []
+    },
+    {
       "title": "Turning Plant Operational Data into Decisions with Software",
       "url": "https://www.smartdatacollective.com/turning-operational-data-decisions-custom/",
       "date": "03 Dec 2026",
@@ -408,12 +489,30 @@
       "tags": []
     },
     {
-      "title": "How to Measure Data Annotation Quality Before Release",
-      "url": "https://www.smartdatacollective.com/measure-data-annotation-quality-agreement-scores-gold/",
-      "date": "26 Nov 2026",
-      "source": "SmartData Collective",
+      "title": "12 Python Libraries You Need to Try by Year End",
+      "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
+      "date": "05 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Two annotators can agree on nearly every support ticket and still miss the ones that need escalation. A dashboard that averages those tickets together can look healthy. Before releasing the dataset, check…",
+      "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
+      "tags": []
+    },
+    {
+      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
+      "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
+      "date": "04 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
+      "tags": []
+    },
+    {
+      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
+      "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
+      "date": "04 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
       "tags": []
     },
     {
@@ -441,51 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "A practical, distribution-free way to make any model report its own uncertainty.",
-      "tags": []
-    },
-    {
-      "title": "10 GitHub Repositories to Master SQL for Data Science",
-      "url": "https://www.kdnuggets.com/10-github-repositories-to-master-sql-for-data-science",
-      "date": "02 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Ten free GitHub repositories, arranged as a learning path, that take you from SQL interview practice and realistic sample data to window functions, query performance tuning, and production analytics with dbt.",
-      "tags": []
-    },
-    {
-      "title": "Frameworks That Will Define Agentic AI Development in 2027",
-      "url": "https://www.kdnuggets.com/frameworks-that-will-define-agentic-ai-development-in-2027",
-      "date": "01 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "From LangGraph to MCP, the tools and protocols separating production-grade agent systems from expensive experiments.",
-      "tags": []
-    },
-    {
-      "title": "The Only Free Course You Need To Become a Professional Data Engineer",
-      "url": "https://www.kdnuggets.com/the-only-free-course-you-need-to-become-a-professional-data-engineer",
-      "date": "01 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Data Engineering ZoomCamp offers free access to reading materials, video tutorials, assignments, homeworks, projects, and workshops.",
-      "tags": []
-    },
-    {
-      "title": "5 Free Zoomcamps From Data Pipelines to AI Agents",
-      "url": "https://www.kdnuggets.com/5-free-zoomcamps-from-data-pipelines-to-ai-agents",
-      "date": "01 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Explore five free hands-on workshops covering data engineering, machine learning, MLOps, LLMs, AI agents, and AI development through practical lessons, homework, projects, and community-based learning.",
-      "tags": []
-    },
-    {
-      "title": "7 Best Rust Packages for Building AI Agents in 2026",
-      "url": "https://www.kdnuggets.com/7-best-rust-packages-for-building-ai-agents-in-2026",
-      "date": "01 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Explore 7 popular Rust libraries for building AI agents, with LLM integrations, MCP tools, multi-agent systems, RAG, memory, and efficient production workflows.",
       "tags": []
     }
   ]
