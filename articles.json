@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T14:55:28.047137+00:00",
+  "generated_at": "2026-12-06T14:54:07.448886+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,24 @@
       "tags": []
     },
     {
+      "title": "Checking Real WordPress Vulnerability Exposure With Durabl",
+      "url": "https://www.smartdatacollective.com/wordpress-vulnerabilities-checking-real-vulnerability/",
+      "date": "06 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Compare advisory conditions with the installed site and track firewall actions and verified fixes separately.",
+      "tags": []
+    },
+    {
+      "title": "How to Pick a System Design Course Built Around Data Flow",
+      "url": "https://www.smartdatacollective.com/pick-system-design-course-built-around-data-flow/",
+      "date": "06 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Test a course with one notification exercise that forces you to explain queues, timeouts, and retries.",
+      "tags": []
+    },
+    {
       "title": "Six AI Google Review Tools Compared on Sentiment and Replies",
       "url": "https://www.smartdatacollective.com/google-review-management-tools-use-ai-sentiment/",
       "date": "05 Dec 2026",
@@ -468,24 +486,6 @@
       "source": "SmartData Collective",
       "section": "news",
       "summary": "Build the next training batch around a recurring mistake the model has enough information to resolve. Group related examples by incident, check the labels and add examples on both sides of the…",
-      "tags": []
-    },
-    {
-      "title": "5 Residential Rotating Proxy Services for Web Scraping",
-      "url": "https://www.smartdatacollective.com/rotating-proxy-services-large-scale-scraping/",
-      "date": "27 Nov 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "Thordata, IPRoyal, Webshare, DataImpulse, and Proxy-Seller sell residential proxy traffic with different purchase minimums and billing terms. If you’re comparing options for an approved data collection project, turn the headline rate into…",
-      "tags": []
-    },
-    {
-      "title": "Data Fragmentation and Measurement Gaps in Programmatic",
-      "url": "https://www.smartdatacollective.com/data-fragmentation-measurement-gaps-affect/",
-      "date": "26 Nov 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "A connected TV platform and a mobile platform can both claim credit for the same sale. Meanwhile, the order system records one purchase. That is one way data fragmentation can distort a…",
       "tags": []
     },
     {
