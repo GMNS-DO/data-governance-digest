@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T14:54:07.448886+00:00",
+  "generated_at": "2026-12-07T17:55:13.681420+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -489,6 +489,24 @@
       "tags": []
     },
     {
+      "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
+      "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
+      "date": "07 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
+      "tags": []
+    },
+    {
+      "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
+      "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
+      "date": "07 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a schema gate that applies safe changes and blocks breaking ones.",
+      "tags": []
+    },
+    {
       "title": "12 Python Libraries You Need to Try by Year End",
       "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
       "date": "05 Dec 2026",
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
-      "tags": []
-    },
-    {
-      "title": "10 AI DevTools You’ll Wish You Discovered Earlier",
-      "url": "https://www.kdnuggets.com/10-ai-devtools-youll-wish-you-discovered-earlier",
-      "date": "03 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Your favorite coding agent can do so much more with these 10 tools.",
-      "tags": []
-    },
-    {
-      "title": "Can Your Model Admit When It’s Unsure? A Guide to Conformal Prediction",
-      "url": "https://www.kdnuggets.com/a-guide-to-conformal-prediction",
-      "date": "02 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "A practical, distribution-free way to make any model report its own uncertainty.",
       "tags": []
     }
   ]
