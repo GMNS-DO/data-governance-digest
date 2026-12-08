@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T17:55:13.681420+00:00",
+  "generated_at": "2026-12-08T17:28:07.119900+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "7 PQC Compliance Platforms for Enterprise Audit Readiness",
+      "url": "https://www.smartdatacollective.com/pqc-compliance-platforms-enterprise-audit-readiness/",
+      "date": "07 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Compare seven vendors by the work they support and the evidence they can produce.",
+      "tags": []
+    },
+    {
       "title": "Checking Real WordPress Vulnerability Exposure With Durabl",
       "url": "https://www.smartdatacollective.com/wordpress-vulnerabilities-checking-real-vulnerability/",
       "date": "06 Dec 2026",
@@ -480,12 +489,21 @@
       "tags": []
     },
     {
-      "title": "Choosing the Next Training Batch from Your Model’s Mistakes",
-      "url": "https://www.smartdatacollective.com/choose-next-training-batch-model-mistakes/",
-      "date": "30 Nov 2026",
-      "source": "SmartData Collective",
+      "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
+      "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
+      "date": "08 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Build the next training batch around a recurring mistake the model has enough information to resolve. Group related examples by incident, check the labels and add examples on both sides of the…",
+      "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
+      "tags": []
+    },
+    {
+      "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
+      "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
+      "date": "08 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
-      "tags": []
-    },
-    {
-      "title": "5 Useful Python Scripts to Automate Your Local LLM Workflows with Ollama",
-      "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-local-llm-workflows",
-      "date": "04 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Five small, dependency-free Python scripts for a local Ollama setup that pack notes, resume prompt batches, validate extracted records, search notes, and smoke-test model changes, each leaving a file you can inspect.",
-      "tags": []
-    },
-    {
-      "title": "Meet Laya: A Fast, Open-Source TypeSafe Jev Alternative That Runs Without a GPU",
-      "url": "https://www.kdnuggets.com/meet-laya-a-fast-open-source-typesafe-jev-alternative-that-runs-without-a-gpu",
-      "date": "03 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how to run lightweight AI decision models locally using Python, classify requests, generate structured predictions, and build fast AI applications without a GPU.",
       "tags": []
     }
   ]
