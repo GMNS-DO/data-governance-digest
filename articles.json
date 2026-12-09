@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:28:07.119900+00:00",
+  "generated_at": "2026-12-09T19:42:57.817142+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,33 @@
       "tags": []
     },
     {
+      "title": "Why Quantum Safe Encryption Starts at the File Level",
+      "url": "https://www.smartdatacollective.com/quantum-threat-data-security-file-level-encryption/",
+      "date": "09 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Start with the files that must stay private longest, and check what protects their keys.",
+      "tags": []
+    },
+    {
+      "title": "Effective Labor Rate and Service Bay Pricing From DMS Data",
+      "url": "https://www.smartdatacollective.com/effective-labor-rate-service-bay-pricing-dms-data/",
+      "date": "09 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Use closed repair orders to explain the gap between posted labor rates and actual labor sales.",
+      "tags": []
+    },
+    {
+      "title": "Criminal Justice Data and Analytics Roles Beyond Policing",
+      "url": "https://www.smartdatacollective.com/criminal-justice-data-analytics-roles-beyond-policing/",
+      "date": "09 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "One examiner checks whether a video copy matches the original; an evidence specialist tracks who handled it.",
+      "tags": []
+    },
+    {
       "title": "7 PQC Compliance Platforms for Enterprise Audit Readiness",
       "url": "https://www.smartdatacollective.com/pqc-compliance-platforms-enterprise-audit-readiness/",
       "date": "07 Dec 2026",
@@ -462,30 +489,21 @@
       "tags": []
     },
     {
-      "title": "How to Use Continuous Sensor Data for Cold Chain Decisions",
-      "url": "https://www.smartdatacollective.com/use-continuous-sensor-data-cold-chain-decisions/",
-      "date": "03 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Running a Sandboxed Coding Agent: A Practical Guide",
+      "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
+      "date": "09 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "A door opening and an overnight cooler failure can both raise the air temperature. The person on call needs to know which signal changed, how long it stayed high, and whether any…",
+      "summary": "How to safely execute AI-generated code using E2B’s isolated microVM environment, from setup to a working agent loop.",
       "tags": []
     },
     {
-      "title": "LLM Training Outsourcing in the Philippines: 2027 Data Ops",
-      "url": "https://www.smartdatacollective.com/llm-training-outsourcing-philippines-labels-reasoning/",
-      "date": "01 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "5 Science Projects You Can Run with AI Agents",
+      "url": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
+      "date": "09 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "For teams budgeting large language model (LLM) training and evaluation work in the Philippines for 2027, a correct final answer tells only part of the story. A model can give that answer…",
-      "tags": []
-    },
-    {
-      "title": "Asia-Pacific CDN Coverage Data: 7 Providers by Country",
-      "url": "https://www.smartdatacollective.com/cdn-providers-asia-pacific-traffic/",
-      "date": "01 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "In an Asia-Pacific coverage map, a CDN can put a dot on Jakarta and still serve a particular customer’s traffic from Singapore. Start a coverage comparison by asking what each dot represents:…",
+      "summary": "Run five weekend projects with Claude Code and open data: hunt for transiting planets in TESS light curves, screen solar cell materials, find the first gravitational wave, measure aftershocks and check your city's warming trend.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a schema gate that applies safe changes and blocks breaking ones.",
-      "tags": []
-    },
-    {
-      "title": "12 Python Libraries You Need to Try by Year End",
-      "url": "https://www.kdnuggets.com/12-python-libraries-you-need-to-try-by-year-end",
-      "date": "05 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Python libraries move fast, and the last three months were busy. If you want the new Python libraries worth your time before 2026 ends, this list covers 12 of them across data, AI agents, and developer tooling.",
-      "tags": []
-    },
-    {
-      "title": "Forget LLMs: Next-Concept Modeling Could Change AI Forever",
-      "url": "https://www.kdnuggets.com/forget-llms-next-concept-modeling-could-change-ai-forever",
-      "date": "04 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Could Next-Concept Modeling (NCM) change the future of AI? Explore how coarse-to-fine text generation challenges traditional LLMs and diffusion models, promising faster inference, lower costs, and more efficient AI.",
       "tags": []
     }
   ]
