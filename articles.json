@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T19:42:57.817142+00:00",
+  "generated_at": "2026-12-10T21:38:46.120668+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -147,6 +147,15 @@
       "tags": []
     },
     {
+      "title": "Controllers Out of Control?",
+      "url": "https://privacyinternational.org/news-analysis/5910/controllers-out-control",
+      "date": "09 Dec 2026",
+      "source": "Privacy International",
+      "section": "regulation",
+      "summary": "",
+      "tags": []
+    },
+    {
       "title": "Legal Briefing: Challenging Tech-Enabled Human Rights Abuses in Migration Enforcement and Border Control",
       "url": "https://privacyinternational.org/report/5908/legal-briefing-challenging-tech-enabled-human-rights-abuses-migration-enforcement-and",
       "date": "02 Dec 2026",
@@ -204,15 +213,6 @@
       "title": "PI's submission to the UK government's Make Work Pay consultation",
       "url": "https://privacyinternational.org/advocacy/5890/pis-submission-uk-governments-make-work-pay-consultation",
       "date": "16 Nov 2026",
-      "source": "Privacy International",
-      "section": "regulation",
-      "summary": "",
-      "tags": []
-    },
-    {
-      "title": "Teacher's Guide to Facial Recognition in Schools: UK Edition",
-      "url": "https://privacyinternational.org/news-analysis/5886/teachers-guide-facial-recognition-schools-uk-edition",
-      "date": "09 Nov 2026",
       "source": "Privacy International",
       "section": "regulation",
       "summary": "",
@@ -417,6 +417,33 @@
       "tags": []
     },
     {
+      "title": "7 Container Monitoring Tools for 2027: Setup Speed, Granularity, and Pricing",
+      "url": "https://www.smartdatacollective.com/container-monitoring-tools/",
+      "date": "10 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "One-second telemetry captures the CPU spike a sixty-second rollup averages away.",
+      "tags": []
+    },
+    {
+      "title": "Fixing a Data Pipeline Network Bottleneck Before Scaling Compute",
+      "url": "https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
+      "date": "10 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Before you buy more compute, check the link that keeps it waiting.",
+      "tags": []
+    },
+    {
+      "title": "How Rising AI Rack Density and Weight Shape Data Center Shells",
+      "url": "https://www.smartdatacollective.com/planning-data-centers-rack-density-ai-hardware-weight/",
+      "date": "10 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "The building has to carry the racks that arrive years after opening day.",
+      "tags": []
+    },
+    {
       "title": "Why Quantum Safe Encryption Starts at the File Level",
       "url": "https://www.smartdatacollective.com/quantum-threat-data-security-file-level-encryption/",
       "date": "09 Dec 2026",
@@ -462,30 +489,21 @@
       "tags": []
     },
     {
-      "title": "How to Pick a System Design Course Built Around Data Flow",
-      "url": "https://www.smartdatacollective.com/pick-system-design-course-built-around-data-flow/",
-      "date": "06 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+      "date": "10 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Test a course with one notification exercise that forces you to explain queues, timeouts, and retries.",
+      "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
       "tags": []
     },
     {
-      "title": "Six AI Google Review Tools Compared on Sentiment and Replies",
-      "url": "https://www.smartdatacollective.com/google-review-management-tools-use-ai-sentiment/",
-      "date": "05 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "7 Real-Time AI Models for Natural Voice Conversations",
+      "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+      "date": "10 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Match SMS invites, AI reply drafts, and multilingual sentiment analytics to your review backlog.",
-      "tags": []
-    },
-    {
-      "title": "Turning Plant Operational Data into Decisions with Software",
-      "url": "https://www.smartdatacollective.com/turning-operational-data-decisions-custom/",
-      "date": "03 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "A buyer knows a shipment is late. The planner is working from yesterday’s stock records, and the crew is setting up for a job that needs the missing lot. Each team has…",
+      "summary": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
-      "tags": []
-    },
-    {
-      "title": "Scrape Images, PDFs, and Videos with Python in 2 Lines",
-      "url": "https://www.kdnuggets.com/scrape-images-pdfs-and-videos-with-python-in-2-lines",
-      "date": "07 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how to automate web scraping with Python, Olostep's AI-powered LLM extractor, and custom schemas to extract media files without HTML selectors or Beautiful Soup.",
-      "tags": []
-    },
-    {
-      "title": "Automating Schema Evolution: Adding, Dropping, and Renaming Columns Without Breaking Pipelines",
-      "url": "https://www.kdnuggets.com/automating-schema-evolution-adding-dropping-and-renaming-columns-without-breaking-pipelines",
-      "date": "07 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how Apache Iceberg handles adding, dropping, renaming, and widening columns across Apache Spark and BigQuery on Google Cloud, and how to build a schema gate that applies safe changes and blocks breaking ones.",
       "tags": []
     }
   ]
