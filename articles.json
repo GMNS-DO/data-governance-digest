@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T21:38:46.120668+00:00",
+  "generated_at": "2026-12-11T22:40:43.195068+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "Evaluating and Governing High-Resolution AI 3D Workflows",
+      "url": "https://www.smartdatacollective.com/enterprise-product-teams-evaluate-govern-high/",
+      "date": "11 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A grille can look right from every angle. Airflow still needs its own check.",
+      "tags": []
+    },
+    {
       "title": "7 Container Monitoring Tools for 2027: Setup Speed, Granularity, and Pricing",
       "url": "https://www.smartdatacollective.com/container-monitoring-tools/",
       "date": "10 Dec 2026",
@@ -480,12 +489,21 @@
       "tags": []
     },
     {
-      "title": "Checking Real WordPress Vulnerability Exposure With Durabl",
-      "url": "https://www.smartdatacollective.com/wordpress-vulnerabilities-checking-real-vulnerability/",
-      "date": "06 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
+      "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
+      "date": "11 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Compare advisory conditions with the installed site and track firewall actions and verified fixes separately.",
+      "summary": "We tested how AI handles clear questions and ambiguous business requests.",
+      "tags": []
+    },
+    {
+      "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
+      "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
+      "date": "11 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside large language models.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Run five weekend projects with Claude Code and open data: hunt for transiting planets in TESS light curves, screen solar cell materials, find the first gravitational wave, measure aftershocks and check your city's warming trend.",
-      "tags": []
-    },
-    {
-      "title": "Getting Started with the Gemini 4 Carbon API: A Practical Python Tutorial",
-      "url": "https://www.kdnuggets.com/getting-started-with-the-gemini-4-carbon-api-a-practical-python-tutorial",
-      "date": "08 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how to use the Gemini 4 Carbon API with Python, including thinking levels, Google Search, code execution, structured outputs, PDF analysis, and background tasks.",
-      "tags": []
-    },
-    {
-      "title": "5 Useful Python Scripts to Automate Your LLM Tool-Calling Workflow",
-      "url": "https://www.kdnuggets.com/5-useful-python-scripts-to-automate-your-llm-tool-calling-workflow",
-      "date": "08 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how Python can simplify LLM tool calling workflows, reduce manual schema maintenance, improve validation, and make tool integration across AI providers more reliable.",
       "tags": []
     }
   ]
