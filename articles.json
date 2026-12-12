@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T22:40:43.195068+00:00",
+  "generated_at": "2026-12-12T21:17:34.486506+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -489,6 +489,15 @@
       "tags": []
     },
     {
+      "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
+      "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
+      "date": "12 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.",
+      "tags": []
+    },
+    {
       "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
       "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
       "date": "11 Dec 2026",
@@ -531,15 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "How to safely execute AI-generated code using E2B’s isolated microVM environment, from setup to a working agent loop.",
-      "tags": []
-    },
-    {
-      "title": "5 Science Projects You Can Run with AI Agents",
-      "url": "https://www.kdnuggets.com/5-science-projects-you-can-run-with-ai-agents",
-      "date": "09 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Run five weekend projects with Claude Code and open data: hunt for transiting planets in TESS light curves, screen solar cell materials, find the first gravitational wave, measure aftershocks and check your city's warming trend.",
       "tags": []
     }
   ]
