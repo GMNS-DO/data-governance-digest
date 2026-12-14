@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T20:37:56.354689+00:00",
+  "generated_at": "2026-12-14T23:56:21.503062+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "Atlas Copco Cybersecurity Incident: How Buyers and Data Teams Verify Parts Orders",
+      "url": "https://www.smartdatacollective.com/atlas-copco-takes-web-applications-offline-detecting/",
+      "date": "14 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A checkout confirmation can arrive before an order appears in history. The purchase order connects what the buyer ordered to what shipped.",
+      "tags": []
+    },
+    {
       "title": "OpenAI and Anthropic Aim for Post-Quantum Security by 2027",
       "url": "https://www.smartdatacollective.com/openai-anthropic-aim-finish-post-quantum-migration-mid/",
       "date": "12 Dec 2026",
@@ -480,12 +489,21 @@
       "tags": []
     },
     {
-      "title": "Effective Labor Rate and Service Bay Pricing From DMS Data",
-      "url": "https://www.smartdatacollective.com/effective-labor-rate-service-bay-pricing-dms-data/",
-      "date": "09 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
+      "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
+      "date": "14 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Use closed repair orders to explain the gap between posted labor rates and actual labor sales.",
+      "summary": "A step-by-step guide to setting up Claude Code GitHub Actions.",
+      "tags": []
+    },
+    {
+      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
+      "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
+      "date": "14 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free models can actually handle.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
-      "tags": []
-    },
-    {
-      "title": "7 Real-Time AI Models for Natural Voice Conversations",
-      "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
-      "date": "10 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
-      "tags": []
-    },
-    {
-      "title": "Running a Sandboxed Coding Agent: A Practical Guide",
-      "url": "https://www.kdnuggets.com/running-a-sandboxed-coding-agent-a-practical-guide",
-      "date": "09 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "How to safely execute AI-generated code using E2B’s isolated microVM environment, from setup to a working agent loop.",
       "tags": []
     }
   ]
