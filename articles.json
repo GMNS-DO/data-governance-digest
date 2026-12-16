@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T01:45:14.148919+00:00",
+  "generated_at": "2026-12-16T16:29:42.844077+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "title": "Balancing the Business Partner / Party Concept",
-      "url": "https://liliendahl.com/2025/08/12/balancing-the-business-partner-party-concept/",
+      "url": "http://liliendahl.com/2025/08/12/balancing-the-business-partner-party-concept/",
       "date": "12 Aug 2025",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -85,7 +85,7 @@
     },
     {
       "title": "The Intersection of Data Observability, MDM and Data Quality",
-      "url": "https://liliendahl.com/2024/05/16/the-intersection-of-data-observability-mdm-and-data-quality/",
+      "url": "http://liliendahl.com/2024/05/16/the-intersection-of-data-observability-mdm-and-data-quality/",
       "date": "16 May 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -94,7 +94,7 @@
     },
     {
       "title": "Product vs Material vs Article vs Item",
-      "url": "https://liliendahl.com/2024/04/25/product-vs-material-vs-article-vs-item/",
+      "url": "http://liliendahl.com/2024/04/25/product-vs-material-vs-article-vs-item/",
       "date": "25 Apr 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -103,7 +103,7 @@
     },
     {
       "title": "Data Matching Efficiency",
-      "url": "https://liliendahl.com/2024/04/16/data-matching-efficiency/",
+      "url": "http://liliendahl.com/2024/04/16/data-matching-efficiency/",
       "date": "16 Apr 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -112,7 +112,7 @@
     },
     {
       "title": "The Intersection Between MDM, PIM and ESG",
-      "url": "https://liliendahl.com/2024/04/11/the-intersection-between-mdm-pim-and-esg/",
+      "url": "http://liliendahl.com/2024/04/11/the-intersection-between-mdm-pim-and-esg/",
       "date": "11 Apr 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -121,7 +121,7 @@
     },
     {
       "title": "The 4 Best Emerging Modern Data Quality Tools for 2024",
-      "url": "https://liliendahl.com/2024/02/29/the-4-best-emerging-modern-data-quality-tools-for-2024/",
+      "url": "http://liliendahl.com/2024/02/29/the-4-best-emerging-modern-data-quality-tools-for-2024/",
       "date": "29 Feb 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -130,7 +130,7 @@
     },
     {
       "title": "Modern Data Quality at Scale using Digna",
-      "url": "https://liliendahl.com/2024/01/23/modern-data-quality-at-scale-using-digna/",
+      "url": "http://liliendahl.com/2024/01/23/modern-data-quality-at-scale-using-digna/",
       "date": "23 Jan 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -139,7 +139,7 @@
     },
     {
       "title": "Three Essential Trends in Data Management for 2024",
-      "url": "https://liliendahl.com/2023/12/21/three-essential-trends-in-data-management-for-2024/",
+      "url": "http://liliendahl.com/2023/12/21/three-essential-trends-in-data-management-for-2024/",
       "date": "21 Dec 2023",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "After an AI Cyberattack, Can You Tell Whose Data Got Out?",
+      "url": "https://www.smartdatacollective.com/ai-cyberattack-can-you-tell-whose-data-got-out/",
+      "date": "16 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A blocked download doesn't tell you whose address was already on the screen.",
+      "tags": []
+    },
+    {
       "title": "Authorized Web Data Pipelines: Managing Anti-Bot Controls",
       "url": "https://www.smartdatacollective.com/authorized-web-data-pipelines-anti-bot-controls/",
       "date": "15 Dec 2026",
@@ -480,12 +489,21 @@
       "tags": []
     },
     {
-      "title": "Fixing a Data Pipeline Network Bottleneck Before Scaling Compute",
-      "url": "https://www.smartdatacollective.com/data-pipeline-only-as-fast-network/",
-      "date": "10 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+      "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+      "date": "16 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Before you buy more compute, check the link that keeps it waiting.",
+      "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
+      "tags": []
+    },
+    {
+      "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
+      "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
+      "date": "16 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up again and again in notebooks, code reviews and slide decks",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free models can actually handle.",
-      "tags": []
-    },
-    {
-      "title": "10 Skills, Plugins, and MCP Servers to Supercharge Claude Code",
-      "url": "https://www.kdnuggets.com/10-skills-plugins-and-mcp-servers-to-supercharge-claude-code",
-      "date": "12 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "I explored the crowded world of agent skills and MCP servers so you don't have to. Here are 10 worth trying.",
-      "tags": []
-    },
-    {
-      "title": "Can AI Pass a Data Science Interview but Fail the Actual Job?",
-      "url": "https://www.kdnuggets.com/can-ai-pass-a-data-science-interview-but-fail-the-actual-job",
-      "date": "11 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "We tested how AI handles clear questions and ambiguous business requests.",
       "tags": []
     }
   ]
