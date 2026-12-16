@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T23:56:21.503062+00:00",
+  "generated_at": "2026-12-16T01:45:14.148919+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,24 @@
       "tags": []
     },
     {
+      "title": "Authorized Web Data Pipelines: Managing Anti-Bot Controls",
+      "url": "https://www.smartdatacollective.com/authorized-web-data-pipelines-anti-bot-controls/",
+      "date": "15 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "An HTTP 200 status does not prove your pipeline captured usable data.",
+      "tags": []
+    },
+    {
+      "title": "How to Standardize Cross-Channel Marketing Data Automation",
+      "url": "https://www.smartdatacollective.com/automate-cross-channel-marketing-reports-practical/",
+      "date": "15 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Two platforms can claim the same sale. Your cross-channel report should count it once.",
+      "tags": []
+    },
+    {
       "title": "Atlas Copco Cybersecurity Incident: How Buyers and Data Teams Verify Parts Orders",
       "url": "https://www.smartdatacollective.com/atlas-copco-takes-web-applications-offline-detecting/",
       "date": "14 Dec 2026",
@@ -471,21 +489,21 @@
       "tags": []
     },
     {
-      "title": "How Rising AI Rack Density and Weight Shape Data Center Shells",
-      "url": "https://www.smartdatacollective.com/planning-data-centers-rack-density-ai-hardware-weight/",
-      "date": "10 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Beyond None: Using Sentinel Values in Python the Right Way",
+      "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
+      "date": "15 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "The building has to carry the racks that arrive years after opening day.",
+      "summary": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
       "tags": []
     },
     {
-      "title": "Why Quantum Safe Encryption Starts at the File Level",
-      "url": "https://www.smartdatacollective.com/quantum-threat-data-security-file-level-encryption/",
-      "date": "09 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
+      "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
+      "date": "15 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "Start with the files that must stay private longest, and check what protects their keys.",
+      "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "We tested how AI handles clear questions and ambiguous business requests.",
-      "tags": []
-    },
-    {
-      "title": "See Inside an LLM: Visualize Mixture-of-Experts Routing with Python",
-      "url": "https://www.kdnuggets.com/see-inside-an-llm-visualize-mixture-of-experts-routing-with-python",
-      "date": "11 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how to use Python, MoE Lightup, and OLMoE to explore interactive animations of token routing, expert activation, and batch processing inside large language models.",
-      "tags": []
-    },
-    {
-      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
-      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
-      "date": "10 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
       "tags": []
     }
   ]
