@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T12:05:51.444756+00:00",
+  "generated_at": "2026-12-18T11:47:10.023750+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "5 ID Scanner SDKs for Enterprise Onboarding Data Pipelines",
+      "url": "https://www.smartdatacollective.com/id-scanner-software-options-enterprise-onboarding/",
+      "date": "17 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A clean scan gives you readable fields. The rest of onboarding depends on the checks and the review queue.",
+      "tags": []
+    },
+    {
       "title": "Data Quality Checks for Two-Week DSP Pilots",
       "url": "https://www.smartdatacollective.com/data-quality-checks-two-week-dsp-pilots/",
       "date": "16 Dec 2026",
@@ -480,12 +489,21 @@
       "tags": []
     },
     {
-      "title": "Evaluating and Governing High-Resolution AI 3D Workflows",
-      "url": "https://www.smartdatacollective.com/enterprise-product-teams-evaluate-govern-high/",
-      "date": "11 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+      "date": "17 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "A grille can look right from every angle. Airflow still needs its own check.",
+      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
+      "tags": []
+    },
+    {
+      "title": "This 27B AI Coding Model Is Smaller Than 6GB",
+      "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+      "date": "17 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.",
-      "tags": []
-    },
-    {
-      "title": "7 Easy Steps to Set Up Automatic Code Reviews With Claude Code",
-      "url": "https://www.kdnuggets.com/7-easy-steps-to-set-up-automatic-code-reviews-with-claude-code",
-      "date": "14 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "A step-by-step guide to setting up Claude Code GitHub Actions.",
-      "tags": []
-    },
-    {
-      "title": "5 Self-Hosted AI Agents You Can Run on Free Tiers",
-      "url": "https://www.kdnuggets.com/5-self-hosted-ai-agents-you-can-run-on-free-tiers",
-      "date": "14 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Compare five self-hosted AI agents, AnythingLLM, OpenClaw, n8n, Dify and OpenHands, with setup commands, free hosting options and a plain reality check on what free tiers and free models can actually handle.",
       "tags": []
     }
   ]
