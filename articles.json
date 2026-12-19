@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T11:47:10.023750+00:00",
-  "article_count": 60,
+  "generated_at": "2026-12-19T11:14:47.932014+00:00",
+  "article_count": 54,
   "articles": [
     {
       "title": "Generative AI acceptable use policy: what to include (free template)",
@@ -486,60 +486,6 @@
       "source": "SmartData Collective",
       "section": "news",
       "summary": "In a 100-report example, ten hours saved still add $400 in labor.",
-      "tags": []
-    },
-    {
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "date": "17 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-      "tags": []
-    },
-    {
-      "title": "This 27B AI Coding Model Is Smaller Than 6GB",
-      "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-      "date": "17 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
-      "tags": []
-    },
-    {
-      "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
-      "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
-      "date": "16 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
-      "tags": []
-    },
-    {
-      "title": "7 Statistical Concepts Data Scientists Still Get Wrong (And How to Fix Them)",
-      "url": "https://www.kdnuggets.com/7-statistical-concepts-data-scientists-still-get-wrong-and-how-to-fix-them",
-      "date": "16 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Most statistical mistakes in data science aren't maths mistakes. The mistake is in what you think the number means, and the same seven misreadings show up again and again in notebooks, code reviews and slide decks",
-      "tags": []
-    },
-    {
-      "title": "Beyond None: Using Sentinel Values in Python the Right Way",
-      "url": "https://www.kdnuggets.com/beyond-none-using-sentinel-values-in-python-the-right-way",
-      "date": "15 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "three distinct sentinel patterns to cope with empty values' ambiguity, through easy-to-follow examples.",
-      "tags": []
-    },
-    {
-      "title": "Can AI Agents Break Bitcoin’s Cryptography? A Hands-On Experiment",
-      "url": "https://www.kdnuggets.com/can-ai-agents-break-bitcoins-cryptography-a-hands-on-experiment",
-      "date": "15 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "I launched three independent AI agents to solve a miniature version of Bitcoin's cryptographic problem and explored what their results mean for the future of Bitcoin.",
       "tags": []
     }
   ]
