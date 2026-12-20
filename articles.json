@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T11:14:47.932014+00:00",
-  "article_count": 54,
+  "generated_at": "2026-12-20T11:24:18.309733+00:00",
+  "article_count": 60,
   "articles": [
     {
       "title": "Generative AI acceptable use policy: what to include (free template)",
@@ -417,6 +417,33 @@
       "tags": []
     },
     {
+      "title": "Auditing Image Segmentation Annotation Pipelines for Vision Models",
+      "url": "https://www.smartdatacollective.com/choose-image-segmentation-annotation-service-computer/",
+      "date": "19 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A low price per image means little if the masks need another round of corrections.",
+      "tags": []
+    },
+    {
+      "title": "Why Duplicate Packet Captures Skew Network Anomaly Models",
+      "url": "https://www.smartdatacollective.com/duplicate-packet-captures-skew-network-anomaly-models/",
+      "date": "19 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "When two sensors see the same SYN, the count can rise while the server keeps sending at the same rate.",
+      "tags": []
+    },
+    {
+      "title": "7 Digital Product Passport Platforms for Supply Chain Data",
+      "url": "https://www.smartdatacollective.com/digital-product-passport-platforms-supply-chain-data/",
+      "date": "19 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A passport demo should show where a supplier claim came from and who is allowed to read it.",
+      "tags": []
+    },
+    {
       "title": "5 ID Scanner SDKs for Enterprise Onboarding Data Pipelines",
       "url": "https://www.smartdatacollective.com/id-scanner-software-options-enterprise-onboarding/",
       "date": "17 Dec 2026",
@@ -462,30 +489,57 @@
       "tags": []
     },
     {
-      "title": "Atlas Copco Cybersecurity Incident: How Buyers and Data Teams Verify Parts Orders",
-      "url": "https://www.smartdatacollective.com/atlas-copco-takes-web-applications-offline-detecting/",
-      "date": "14 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
+      "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
+      "date": "19 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "A checkout confirmation can arrive before an order appears in history. The purchase order connects what the buyer ordered to what shipped.",
+      "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
       "tags": []
     },
     {
-      "title": "OpenAI and Anthropic Aim for Post-Quantum Security by 2027",
-      "url": "https://www.smartdatacollective.com/openai-anthropic-aim-finish-post-quantum-migration-mid/",
-      "date": "12 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "The Data Scientist Who Never Built a Model",
+      "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
+      "date": "18 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "The midnight payroll export and the laptop test can use different encryption settings.",
+      "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
       "tags": []
     },
     {
-      "title": "When AI Agents Save Time at Work, Who Gets It Back?",
-      "url": "https://www.smartdatacollective.com/ai-agents-save-time-work-who-gets-it-back/",
-      "date": "12 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
+      "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
+      "date": "18 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "In a 100-report example, ten hours saved still add $400 in labor.",
+      "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
+      "tags": []
+    },
+    {
+      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
+      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
+      "date": "17 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
+      "tags": []
+    },
+    {
+      "title": "This 27B AI Coding Model Is Smaller Than 6GB",
+      "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
+      "date": "17 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
+      "tags": []
+    },
+    {
+      "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
+      "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
+      "date": "16 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
       "tags": []
     }
   ]
