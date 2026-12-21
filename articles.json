@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T11:24:18.309733+00:00",
+  "generated_at": "2026-12-21T13:50:59.384114+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -489,6 +489,15 @@
       "tags": []
     },
     {
+      "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
+      "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
+      "date": "21 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
+      "tags": []
+    },
+    {
       "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
       "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
       "date": "19 Dec 2026",
@@ -531,15 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
-      "tags": []
-    },
-    {
-      "title": "Why Human-in-the-Loop Is Still Essential for Training Robust Behavioral Models",
-      "url": "https://www.kdnuggets.com/why-human-in-the-loop-is-still-essential-for-training-robust-behavioral-models",
-      "date": "16 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Synthetic panels speed up behavioral research but produce overconfident, sterile data. Learn why human-in-the-loop review still matters and how to build a workflow that routes uncertain outputs to people.",
       "tags": []
     }
   ]
