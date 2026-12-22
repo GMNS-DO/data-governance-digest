@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T13:50:59.384114+00:00",
+  "generated_at": "2026-12-22T13:12:34.135525+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -489,6 +489,24 @@
       "tags": []
     },
     {
+      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+      "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+      "date": "22 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over the holiday break.",
+      "tags": []
+    },
+    {
+      "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
+      "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
+      "date": "21 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
+      "tags": []
+    },
+    {
       "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
       "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
       "date": "21 Dec 2026",
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
-      "tags": []
-    },
-    {
-      "title": "Self-Optimizing Inference Engines: What They Are and Why They Matter for AI Agents",
-      "url": "https://www.kdnuggets.com/self-optimizing-inference-engines-what-they-are-and-why-they-matter-for-ai-agents",
-      "date": "17 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how self-optimizing inference engines use agents to find bottlenecks, rewrite kernels and schedulers, and keep only verified gains, plus five projects to know and what you can do for your agent stack today.",
-      "tags": []
-    },
-    {
-      "title": "This 27B AI Coding Model Is Smaller Than 6GB",
-      "url": "https://www.kdnuggets.com/this-27b-ai-coding-model-is-smaller-than-6gb",
-      "date": "17 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Learn how to run Ternary Bonsai 2.5 27B locally using llama.cpp, a powerful AI coding model compressed to under 6GB with ternary quantization.",
       "tags": []
     }
   ]
