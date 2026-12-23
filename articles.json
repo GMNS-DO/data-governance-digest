@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T13:12:34.135525+00:00",
-  "article_count": 60,
+  "generated_at": "2026-12-23T12:53:46.760066+00:00",
+  "article_count": 54,
   "articles": [
     {
       "title": "Generative AI acceptable use policy: what to include (free template)",
@@ -486,60 +486,6 @@
       "source": "SmartData Collective",
       "section": "news",
       "summary": "Two platforms can claim the same sale. Your cross-channel report should count it once.",
-      "tags": []
-    },
-    {
-      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
-      "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
-      "date": "22 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over the holiday break.",
-      "tags": []
-    },
-    {
-      "title": "AI and Quantum Computing Are Threatening Modern Encryption: Are We Ready?",
-      "url": "https://www.kdnuggets.com/ai-and-quantum-computing-are-threatening-modern-encryption-are-we-ready",
-      "date": "21 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Recent advances in AI and quantum computing are challenging modern encryption, from online banking to Bitcoin. Here's why the threat is real and why we need cryptographically agile systems that can evolve as new threats emerge.",
-      "tags": []
-    },
-    {
-      "title": "The State of Agentic AI in 2027: Where We’re Headed and What’s Overhyped",
-      "url": "https://www.kdnuggets.com/the-state-of-agentic-ai-in-2027-where-were-headed-and-whats-overhyped",
-      "date": "21 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Gartner predicts 40% of agentic AI projects will be canceled by 2027. Here's what's working, what isn't, and what data scientists need to know.",
-      "tags": []
-    },
-    {
-      "title": "You’re Probably Not Using ChatGPT to Its Full Potential: 10 Plugins Worth Installing",
-      "url": "https://www.kdnuggets.com/youre-probably-not-using-chatgpt-to-its-full-potential-10-plugins-worth-installing",
-      "date": "19 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Discover 10 ChatGPT plugins for creating visuals and diagrams, accessing the latest documentation, researching, personalizing writing, scraping websites, analyzing data, managing notes, building apps, and generating videos.",
-      "tags": []
-    },
-    {
-      "title": "The Data Scientist Who Never Built a Model",
-      "url": "https://www.kdnuggets.com/the-data-scientist-who-never-built-a-model",
-      "date": "18 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "SQL, statistics, and clear metrics answer many business questions without machine learning.",
-      "tags": []
-    },
-    {
-      "title": "Cursor vs. GitHub Copilot vs. Windsurf for Data Science: Here’s My Verdict",
-      "url": "https://www.kdnuggets.com/cursor-vs-github-copilot-vs-windsurf-for-data-science-heres-my-verdict",
-      "date": "18 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "The AI coding tool space has never been more crowded, and for data scientists, picking the wrong one costs real time. Here’s a direct comparison of the three leading contenders in 2026.",
       "tags": []
     }
   ]
