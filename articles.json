@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T12:53:46.760066+00:00",
-  "article_count": 54,
+  "generated_at": "2026-12-24T12:58:11.591213+00:00",
+  "article_count": 60,
   "articles": [
     {
       "title": "Generative AI acceptable use policy: what to include (free template)",
@@ -486,6 +486,60 @@
       "source": "SmartData Collective",
       "section": "news",
       "summary": "Two platforms can claim the same sale. Your cross-channel report should count it once.",
+      "tags": []
+    },
+    {
+      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
+      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
+      "date": "23 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
+      "tags": []
+    },
+    {
+      "title": "Top 6 Python Libraries for Structured LLM Outputs",
+      "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
+      "date": "23 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.",
+      "tags": []
+    },
+    {
+      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+      "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
+      "date": "22 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
+      "tags": []
+    },
+    {
+      "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
+      "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
+      "date": "22 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
+      "tags": []
+    },
+    {
+      "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
+      "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
+      "date": "22 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
+      "tags": []
+    },
+    {
+      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
+      "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
+      "date": "22 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over the holiday break.",
       "tags": []
     }
   ]
