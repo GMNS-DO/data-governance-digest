@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T12:58:11.591213+00:00",
+  "generated_at": "2026-12-25T12:50:56.688152+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,51 @@
       "tags": []
     },
     {
+      "title": "How Agencies Use Web Analytics to Measure Law Firm Search, Site Speed, and Ads",
+      "url": "https://www.smartdatacollective.com/law-firm-analytics-search-site-performance-paid-leads/",
+      "date": "25 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A higher search ranking matters more when you can trace it to a booked consultation.",
+      "tags": []
+    },
+    {
+      "title": "7 Data Center Firewall Options for AI Workloads",
+      "url": "https://www.smartdatacollective.com/data-center-firewalls-ai-workloads/",
+      "date": "24 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A gateway’s speed matters only for the traffic that actually crosses it.",
+      "tags": []
+    },
+    {
+      "title": "7 GEO Companies Compared on AI Sentiment and Brand Accuracy",
+      "url": "https://www.smartdatacollective.com/geo-companies-compared-ai-sentiment-brand-accuracy/",
+      "date": "24 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "Ask each firm who checks the price, who can change the source and who verifies the correction.",
+      "tags": []
+    },
+    {
+      "title": "7 Military Drone Databases and Directories Compared",
+      "url": "https://www.smartdatacollective.com/military-drone-catalogs-databases-use/",
+      "date": "24 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "An entry updated this morning can still rely on a photograph taken ten years ago.",
+      "tags": []
+    },
+    {
+      "title": "How Data Teams Use Layered Defenses Against Cyber Threats",
+      "url": "https://www.smartdatacollective.com/data-teams-counter-modern-cybersecurity-threats/",
+      "date": "24 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "The first sign of trouble may be a second export that nobody in finance requested.",
+      "tags": []
+    },
+    {
       "title": "Auditing Image Segmentation Annotation Pipelines for Vision Models",
       "url": "https://www.smartdatacollective.com/choose-image-segmentation-annotation-service-computer/",
       "date": "19 Dec 2026",
@@ -444,48 +489,12 @@
       "tags": []
     },
     {
-      "title": "5 ID Scanner SDKs for Enterprise Onboarding Data Pipelines",
-      "url": "https://www.smartdatacollective.com/id-scanner-software-options-enterprise-onboarding/",
-      "date": "17 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
+      "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
+      "date": "24 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "A clean scan gives you readable fields. The rest of onboarding depends on the checks and the review queue.",
-      "tags": []
-    },
-    {
-      "title": "Data Quality Checks for Two-Week DSP Pilots",
-      "url": "https://www.smartdatacollective.com/data-quality-checks-two-week-dsp-pilots/",
-      "date": "16 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "The placement with the cheapest installs can cost more per user who sticks around for a week.",
-      "tags": []
-    },
-    {
-      "title": "After an AI Cyberattack, Can You Tell Whose Data Got Out?",
-      "url": "https://www.smartdatacollective.com/ai-cyberattack-can-you-tell-whose-data-got-out/",
-      "date": "16 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "A blocked download doesn't tell you whose address was already on the screen.",
-      "tags": []
-    },
-    {
-      "title": "Authorized Web Data Pipelines: Managing Anti-Bot Controls",
-      "url": "https://www.smartdatacollective.com/authorized-web-data-pipelines-anti-bot-controls/",
-      "date": "15 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "An HTTP 200 status does not prove your pipeline captured usable data.",
-      "tags": []
-    },
-    {
-      "title": "How to Standardize Cross-Channel Marketing Data Automation",
-      "url": "https://www.smartdatacollective.com/automate-cross-channel-marketing-reports-practical/",
-      "date": "15 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "Two platforms can claim the same sale. Your cross-channel report should count it once.",
+      "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
       "tags": []
     },
     {
@@ -531,15 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
-      "tags": []
-    },
-    {
-      "title": "7 Free Courses to Learn AI Engineering Over the Holiday Break",
-      "url": "https://www.kdnuggets.com/7-free-courses-to-learn-ai-engineering-over-the-holiday-break",
-      "date": "22 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Explore free AI engineering courses to learn AI agents, agentic RAG, context engineering, harness engineering, agent evaluation, LLM fine-tuning, and vision-language models over the holiday break.",
       "tags": []
     }
   ]
