@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T12:50:56.688152+00:00",
+  "generated_at": "2026-12-26T12:08:24.516414+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "Why Blockchain Users Switch Wallets and How Data Shows What Brings Them Back",
+      "url": "https://www.smartdatacollective.com/crypto-users-leave-app-brings-them-back/",
+      "date": "25 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "An exchange can send money back to a wallet while its owner still has the app closed.",
+      "tags": []
+    },
+    {
       "title": "How Agencies Use Web Analytics to Measure Law Firm Search, Site Speed, and Ads",
       "url": "https://www.smartdatacollective.com/law-firm-analytics-search-site-performance-paid-leads/",
       "date": "25 Dec 2026",
@@ -477,15 +486,6 @@
       "source": "SmartData Collective",
       "section": "news",
       "summary": "When two sensors see the same SYN, the count can rise while the server keeps sending at the same rate.",
-      "tags": []
-    },
-    {
-      "title": "7 Digital Product Passport Platforms for Supply Chain Data",
-      "url": "https://www.smartdatacollective.com/digital-product-passport-platforms-supply-chain-data/",
-      "date": "19 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "A passport demo should show where a supplier claim came from and who is allowed to read it.",
       "tags": []
     },
     {
