@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T12:08:24.516414+00:00",
+  "generated_at": "2026-12-27T12:22:57.422571+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -489,6 +489,15 @@
       "tags": []
     },
     {
+      "title": "12 New Python Libraries You Need to Try in 2027",
+      "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
+      "date": "26 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+      "tags": []
+    },
+    {
       "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
       "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
       "date": "24 Dec 2026",
@@ -531,15 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
-      "tags": []
-    },
-    {
-      "title": "Speeding Up I/O-Bound Python: From Sequential Loops to Production-Ready Asyncio",
-      "url": "https://www.kdnuggets.com/speeding-up-i-o-bound-python-from-sequential-loops-to-production-ready-asyncio",
-      "date": "22 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Build a batch URL checker in Python four ways: a sequential loop, threading, asyncio, and a production-level version with semaphores, timeouts, and queuing. Compare their speed and resilience for I/O-bound work.",
       "tags": []
     }
   ]
