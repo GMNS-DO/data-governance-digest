@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:22:57.422571+00:00",
+  "generated_at": "2026-12-28T15:08:59.487327+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -489,6 +489,15 @@
       "tags": []
     },
     {
+      "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
+      "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
+      "date": "28 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
+      "tags": []
+    },
+    {
       "title": "12 New Python Libraries You Need to Try in 2027",
       "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
       "date": "26 Dec 2026",
@@ -525,21 +534,12 @@
       "tags": []
     },
     {
-      "title": "AI for Business Automation: How to Build and Run a Company With AI Agents, Tools, and Real Examples",
+      "title": "AI for Business Automation: Build and Run a Company With AI Agents",
       "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
       "date": "22 Dec 2026",
       "source": "KDnuggets",
       "section": "news",
-      "summary": "Find out how artificial intelligence (AI) is changing the way business processes are handled and how entrepreneurs can use AI-based agents and automation to grow and run their businesses.",
-      "tags": []
-    },
-    {
-      "title": "Guardio vs Bitdefender: Browser Protection or Full Suite",
-      "url": "https://www.kdnuggets.com/guardio-vs-bitdefender-browser-protection-or-full-suite",
-      "date": "22 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Guardio vs Bitdefender: Guardio's browser-focused scam and phishing protection next to Bitdefender Total Security's broader device defences.",
+      "summary": "AI for business automation is no longer just about cutting costs. Learn how AI agents can build your website, run outreach, handle support, and send invoices with real examples and results from actual deployments.",
       "tags": []
     }
   ]
