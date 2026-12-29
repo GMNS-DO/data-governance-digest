@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T15:08:59.487327+00:00",
+  "generated_at": "2026-12-29T14:14:54.022681+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -489,57 +489,57 @@
       "tags": []
     },
     {
-      "title": "5 Open-Source Tools to Debug and Monitor AI Agents",
-      "url": "https://www.kdnuggets.com/5-open-source-tools-to-debug-and-monitor-ai-agents",
-      "date": "28 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Compare Langfuse, Opik, OpenLLMetry, MLflow Tracing and Laminar for tracing, evaluating and self-hosting AI agents, with the same example agent instrumented in each so you can pick the right one for your stack.",
+      "title": "Issue #77 - Choosing a Data Warehouse for the AI-Enabled Era",
+      "url": "https://thedataecosystem.substack.com/p/issue-77-choosing-a-data-warehouse",
+      "date": "20 Dec 2026",
+      "source": "The Data Ecosystem (Substack)",
+      "section": "opinions",
+      "summary": "A 15-minute read on how to select the right tool to enable data & AI for your business, with the evidence to back it all up",
       "tags": []
     },
     {
-      "title": "12 New Python Libraries You Need to Try in 2027",
-      "url": "https://www.kdnuggets.com/12-new-python-libraries-you-need-to-try-in-2027",
-      "date": "26 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
+      "title": "Issue #76 - What is a Data Warehouse (and why AI needs one)",
+      "url": "https://thedataecosystem.substack.com/p/issue-76-what-is-a-data-warehouse",
+      "date": "13 Dec 2026",
+      "source": "The Data Ecosystem (Substack)",
+      "section": "opinions",
+      "summary": "What a data warehouse does, why AI makes it matter more, and what a good one looks like",
       "tags": []
     },
     {
-      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-      "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-      "date": "24 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
+      "title": "Issue #75 - AI Usage Is Growing But Its Value Isn’t",
+      "url": "https://thedataecosystem.substack.com/p/issue-75-ai-usage-vs-value",
+      "date": "06 Dec 2026",
+      "source": "The Data Ecosystem (Substack)",
+      "section": "opinions",
+      "summary": "The real issues that leaders are having with AI adoption and why it is plateauing in most organizations",
       "tags": []
     },
     {
-      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
-      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-      "date": "23 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
+      "title": "Issue #74 – Data Leader Therapy (Part 3 - Solutions)",
+      "url": "https://thedataecosystem.substack.com/p/issue-74-data-leader-therapy-solutions",
+      "date": "25 Oct 2026",
+      "source": "The Data Ecosystem (Substack)",
+      "section": "opinions",
+      "summary": "As a data professional or leader, there are five traits that are crucial to being successful",
       "tags": []
     },
     {
-      "title": "Top 6 Python Libraries for Structured LLM Outputs",
-      "url": "https://www.kdnuggets.com/top-6-python-libraries-for-structured-llm-outputs",
-      "date": "23 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Compare six Python libraries that return typed objects from LLM responses using retries, constrained decoding, validators, and more.",
+      "title": "Issue #73 – Data Leader Therapy (Part 2 - Opportunities)",
+      "url": "https://thedataecosystem.substack.com/p/issue-73-data-leader-therapy-opportunities",
+      "date": "11 Oct 2026",
+      "source": "The Data Ecosystem (Substack)",
+      "section": "opinions",
+      "summary": "In the crazy world of AI, what are data leaders actually excited about? And what can you learn from this?",
       "tags": []
     },
     {
-      "title": "AI for Business Automation: Build and Run a Company With AI Agents",
-      "url": "https://www.kdnuggets.com/abacus-ai-for-business-automation",
-      "date": "22 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "AI for business automation is no longer just about cutting costs. Learn how AI agents can build your website, run outreach, handle support, and send invoices with real examples and results from actual deployments.",
+      "title": "Issue #72 – Data Leader Therapy (Part 1 - Worries)",
+      "url": "https://thedataecosystem.substack.com/p/issue-72-data-leader-therapy-worries",
+      "date": "04 Oct 2026",
+      "source": "The Data Ecosystem (Substack)",
+      "section": "opinions",
+      "summary": "Does AI keep you up at night? Well for data leaders, it is only one of the many worries",
       "tags": []
     }
   ]
