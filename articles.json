@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T13:25:52.386623+00:00",
+  "generated_at": "2026-12-31T13:41:26.078206+00:00",
   "article_count": 60,
   "articles": [
     {
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "AI Agent Sandbox Security: Runtime Controls for Enterprises",
+      "url": "https://www.smartdatacollective.com/ai-agents-cross-sandbox-boundaries-runtime-controls/",
+      "date": "31 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "A refused request is easy to show, but proving that a stopped agent has lost its access takes a timed test.",
+      "tags": []
+    },
+    {
       "title": "Is Vibe Coding Bad? What to Do Before Your Platform Closes",
       "url": "https://www.smartdatacollective.com/vibe-coding-bad-platform-closing/",
       "date": "30 Dec 2026",
@@ -480,12 +489,21 @@
       "tags": []
     },
     {
-      "title": "How Data Teams Use Layered Defenses Against Cyber Threats",
-      "url": "https://www.smartdatacollective.com/data-teams-counter-modern-cybersecurity-threats/",
-      "date": "24 Dec 2026",
-      "source": "SmartData Collective",
+      "title": "Claude Code, AI Engineering, and Python: The 10 Most-Read KDnuggets Articles of 2026",
+      "url": "https://www.kdnuggets.com/claude-code-ai-engineering-and-python-the-10-most-read-kdnuggets-articles-of-2026",
+      "date": "31 Dec 2026",
+      "source": "KDnuggets",
       "section": "news",
-      "summary": "The first sign of trouble may be a second export that nobody in finance requested.",
+      "summary": "Here are the 10 articles you read the most this year, plus 10 more that came close.",
+      "tags": []
+    },
+    {
+      "title": "The 2027 Tech Stack for Vibe Coding",
+      "url": "https://www.kdnuggets.com/the-2027-tech-stack-for-vibe-coding",
+      "date": "30 Dec 2026",
+      "source": "KDnuggets",
+      "section": "news",
+      "summary": "Learn what vibe coding really means, what changed in 2026, and how the nine layers of a modern stack fit together, with tools to pick for each layer and two starter stacks for developers and non-developers.",
       "tags": []
     },
     {
@@ -522,24 +540,6 @@
       "source": "KDnuggets",
       "section": "news",
       "summary": "Discover 12 new Python libraries to try in 2027 for data science, machine learning, AI development, web scraping, and automation.",
-      "tags": []
-    },
-    {
-      "title": "5 Fun Projects to Build Over the Holiday Break (Claude Code + Local Models)",
-      "url": "https://www.kdnuggets.com/5-fun-projects-to-build-over-the-holiday-break-claude-code-local-models",
-      "date": "24 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "What can you build with Claude Code over the holidays? How about your own AI podcast generator, investment research team, or murder mystery game? Here are 5 fun projects to try during the break.",
-      "tags": []
-    },
-    {
-      "title": "The Team Behind n8n Just Released an Open-Source AI Agent With Its Own Computer",
-      "url": "https://www.kdnuggets.com/the-team-behind-n8n-just-released-an-open-source-ai-agent-with-its-own-computer",
-      "date": "23 Dec 2026",
-      "source": "KDnuggets",
-      "section": "news",
-      "summary": "Discover Nod, an open-source personal AI assistant from the team behind n8n, and learn how to set it up with GLM-5.4, connect your applications, and automate everyday tasks.",
       "tags": []
     }
   ]
