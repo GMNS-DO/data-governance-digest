@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-31T13:41:26.078206+00:00",
+  "generated_at": "2027-01-01T14:12:09.043413+00:00",
   "article_count": 60,
   "articles": [
+    {
+      "title": "The Best AI Governance Courses for Data Professionals",
+      "url": "https://www.lightsondata.com/best-ai-governance-courses/",
+      "date": "31 Dec 2026",
+      "source": "LightsOnData",
+      "section": "tools",
+      "summary": "The short answer. Choose Data Governance in the Age of AI if you work in data and need to extend your data governance program to AI. Choose the IAPP's AIGP if you want a recognized credential. Choose Oxford's AI Governance course on Coursera if you want a low-cost introduction.There are now a lot of AI [] The post The Best AI Governance Courses for Data Professionals appeared first on LightsOnData .",
+      "tags": []
+    },
+    {
+      "title": "AI Governance vs. Data Governance and Why You Need Both",
+      "url": "https://www.lightsondata.com/ai-governance-vs-data-governance/",
+      "date": "31 Dec 2026",
+      "source": "LightsOnData",
+      "section": "tools",
+      "summary": "Data governance makes sure your data is managed as an asset, with clear policies, standards, roles and responsibilities. AI governance makes sure your AI systems behave responsibly, stay within their approved use and have someone accountable for what they do.In short, data governance makes AI possible. AI governance makes AI responsible.If an AI system gives [] The post AI Governance vs. Data Governance and Why You Need Both appeared first on LightsOnData .",
+      "tags": []
+    },
     {
       "title": "Generative AI acceptable use policy: what to include (free template)",
       "url": "https://www.lightsondata.com/generative-ai-acceptable-use-policy-what-to-include-free-template/",
@@ -57,26 +75,8 @@
       "tags": []
     },
     {
-      "title": "Optimizing retail operations through a practical data strategy",
-      "url": "https://www.lightsondata.com/optimizing-retail-operations-through-a-practical-data-strategy/",
-      "date": "26 Aug 2025",
-      "source": "LightsOnData",
-      "section": "tools",
-      "summary": "Given the pace of change in the retail sector, impactful decisions can be a competitive advantage, but many organizations are still in the dark. They're not operating with actionable insights... trusting their gut to make decisions while keeping data in a silo. The solution? An all-inclusive data strategy that makes sense for the organization.This article [] The post Optimizing retail operations through a practical data strategy appeared first on LightsOnData .",
-      "tags": []
-    },
-    {
-      "title": "Transforming Marketing Data into Business Growth: Key Insights and Strategies",
-      "url": "https://www.lightsondata.com/transforming-marketing-data-into-business-growth-key-insights-and-strategies/",
-      "date": "15 Dec 2024",
-      "source": "LightsOnData",
-      "section": "tools",
-      "summary": "Marketing leaders and data professionals often grapple with a familiar challenge: how to transform marketing data into tangible business growth. During a recent episode of The Lights on Data Show, I had the privilege of speaking with Kasper Bossen-Rasmussen, founder and CEO of Accutics, about this very topic. Together, we explored key takeaways for addressing [] The post Transforming Marketing Data into Business Growth: Key Insights and Strategies appeared first on LightsOnData .",
-      "tags": []
-    },
-    {
       "title": "Balancing the Business Partner / Party Concept",
-      "url": "https://liliendahl.com/2025/08/12/balancing-the-business-partner-party-concept/",
+      "url": "http://liliendahl.com/2025/08/12/balancing-the-business-partner-party-concept/",
       "date": "12 Aug 2025",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -85,7 +85,7 @@
     },
     {
       "title": "The Intersection of Data Observability, MDM and Data Quality",
-      "url": "https://liliendahl.com/2024/05/16/the-intersection-of-data-observability-mdm-and-data-quality/",
+      "url": "http://liliendahl.com/2024/05/16/the-intersection-of-data-observability-mdm-and-data-quality/",
       "date": "16 May 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -94,7 +94,7 @@
     },
     {
       "title": "Product vs Material vs Article vs Item",
-      "url": "https://liliendahl.com/2024/04/25/product-vs-material-vs-article-vs-item/",
+      "url": "http://liliendahl.com/2024/04/25/product-vs-material-vs-article-vs-item/",
       "date": "25 Apr 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -103,7 +103,7 @@
     },
     {
       "title": "Data Matching Efficiency",
-      "url": "https://liliendahl.com/2024/04/16/data-matching-efficiency/",
+      "url": "http://liliendahl.com/2024/04/16/data-matching-efficiency/",
       "date": "16 Apr 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -112,7 +112,7 @@
     },
     {
       "title": "The Intersection Between MDM, PIM and ESG",
-      "url": "https://liliendahl.com/2024/04/11/the-intersection-between-mdm-pim-and-esg/",
+      "url": "http://liliendahl.com/2024/04/11/the-intersection-between-mdm-pim-and-esg/",
       "date": "11 Apr 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -121,7 +121,7 @@
     },
     {
       "title": "The 4 Best Emerging Modern Data Quality Tools for 2024",
-      "url": "https://liliendahl.com/2024/02/29/the-4-best-emerging-modern-data-quality-tools-for-2024/",
+      "url": "http://liliendahl.com/2024/02/29/the-4-best-emerging-modern-data-quality-tools-for-2024/",
       "date": "29 Feb 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -130,7 +130,7 @@
     },
     {
       "title": "Modern Data Quality at Scale using Digna",
-      "url": "https://liliendahl.com/2024/01/23/modern-data-quality-at-scale-using-digna/",
+      "url": "http://liliendahl.com/2024/01/23/modern-data-quality-at-scale-using-digna/",
       "date": "23 Jan 2024",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -139,7 +139,7 @@
     },
     {
       "title": "Three Essential Trends in Data Management for 2024",
-      "url": "https://liliendahl.com/2023/12/21/three-essential-trends-in-data-management-for-2024/",
+      "url": "http://liliendahl.com/2023/12/21/three-essential-trends-in-data-management-for-2024/",
       "date": "21 Dec 2023",
       "source": "Henrik Liliendahl",
       "section": "opinions",
@@ -417,6 +417,15 @@
       "tags": []
     },
     {
+      "title": "Quantum Computers Have Delivery Dates. One Has Already Slipped.",
+      "url": "https://www.smartdatacollective.com/quantum-computing-vendors-delivery-targets/",
+      "date": "31 Dec 2026",
+      "source": "SmartData Collective",
+      "section": "news",
+      "summary": "The hardware you can run today says more about a vendor than its 2030 roadmap.",
+      "tags": []
+    },
+    {
       "title": "AI Agent Sandbox Security: Runtime Controls for Enterprises",
       "url": "https://www.smartdatacollective.com/ai-agents-cross-sandbox-boundaries-runtime-controls/",
       "date": "31 Dec 2026",
@@ -477,15 +486,6 @@
       "source": "SmartData Collective",
       "section": "news",
       "summary": "Ask each firm who checks the price, who can change the source and who verifies the correction.",
-      "tags": []
-    },
-    {
-      "title": "7 Military Drone Databases and Directories Compared",
-      "url": "https://www.smartdatacollective.com/military-drone-catalogs-databases-use/",
-      "date": "24 Dec 2026",
-      "source": "SmartData Collective",
-      "section": "news",
-      "summary": "An entry updated this morning can still rely on a photograph taken ten years ago.",
       "tags": []
     },
     {
